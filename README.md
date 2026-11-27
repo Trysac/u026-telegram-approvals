@@ -8,8 +8,6 @@ Human approval queue for agent actions with HMAC-signed Telegram inline buttons,
 
 ## Problem
 
-## Problem
-
 An agent that can post, pay or send messages on someone's behalf needs a human to approve those
 actions before they happen, and Telegram inline buttons are a convenient place to ask. Wiring
 that by hand usually means trusting whatever callback data comes back, checking the chat instead
@@ -29,8 +27,6 @@ uv add trysac-telegram-approvals
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
-
-## Usage
 
 ## Usage
 
