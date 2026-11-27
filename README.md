@@ -1,7 +1,6 @@
 # telegram-approvals
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-telegram-approvals)](https://pypi.org/project/trysac-telegram-approvals/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-telegram-approvals)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u026-telegram-approvals/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u026-telegram-approvals/actions/workflows/ci.yml)
 
 Human approval queue for agent actions with HMAC-signed Telegram inline buttons, approver allow list, expiry and a bounded audit trail
@@ -20,10 +19,12 @@ rules: you supply a `TelegramTransport`, and all state is lost on restart.
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-telegram-approvals
+pip install "git+https://github.com/Trysac/u026-telegram-approvals"
 # or
-uv add trysac-telegram-approvals
+uv add "git+https://github.com/Trysac/u026-telegram-approvals"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
